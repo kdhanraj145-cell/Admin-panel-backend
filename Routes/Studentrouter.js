@@ -12,7 +12,7 @@ router.post(
   validate,                
   studentdata              
 );
-router.get("/get_studentdata",authmiddleware,get_studentdata)
+router.get("/get_studentdata",get_studentdata)
 router.delete("/stu_delete/:id",authmiddleware,Delete_stu)
 router.put("/edit_stu/:id",edit_stu,authmiddleware)
 export default router
