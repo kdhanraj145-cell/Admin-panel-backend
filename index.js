@@ -24,7 +24,7 @@ app.get("/", (req, res) => {
 
 mongoose.connect("mongodb+srv://dhanrajd158_db_user:test1234@cluster0.dmc0nz2.mongodb.net/")
 .then(()=>{
-    console.log("Db connected index")
+    console.log("Db connected")
 })
 .catch((err)=>{
     console.log(err)
